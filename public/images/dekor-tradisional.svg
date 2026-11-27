@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b3401f"/>
+      <stop offset="100%" stop-color="#e07b39"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4d58d"/><stop offset="100%" stop-color="#e6c65c"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <path d="M150 380 V180 a150 110 0 0 1 300 0 V380" fill="#8c2f16" stroke="url(#gold)" stroke-width="5"/>
+  <g fill="url(#gold)">
+    <circle cx="300" cy="140" r="18"/>
+    <circle cx="220" cy="185" r="12"/><circle cx="380" cy="185" r="12"/>
+    <circle cx="175" cy="240" r="9"/><circle cx="425" cy="240" r="9"/>
+  </g>
+  <rect x="200" y="280" width="200" height="70" rx="6" fill="url(#gold)"/>
+  <text x="300" y="325" font-family="Georgia, serif" font-size="26" fill="#8c2f16" text-anchor="middle">Panggih</text>
+</svg>
